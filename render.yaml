@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ludo-backend
+    runtime: java
+    buildCommand: ./gradlew bootJar
+    startCommand: java -jar build/libs/ludo-backend.jar
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: CORS_ORIGINS
+        value: https://your-username.github.io
